@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-black font-body text-paper antialiased;
+}
+
+::selection {
+  background-color: rgba(43, 108, 255, 0.4);
+  color: #f3f5f9;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0e13;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a2029;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2b6cff;
+}

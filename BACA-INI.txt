@@ -1,0 +1,16 @@
+Taruh file backsound instrumental kamu di folder ini dengan nama persis:
+
+    backsound.mp3
+
+Belum disertakan contoh file di sini karena proyek ini dibuat tanpa akses
+internet, jadi tidak ada file audio pihak ketiga yang bisa dipastikan
+lisensinya. Supaya 100% legal, unduh sendiri instrumental tanpa lirik dari
+salah satu sumber gratis & berlisensi jelas berikut, lalu ganti namanya
+menjadi backsound.mp3:
+
+- YouTube Audio Library (studio.youtube.com -> Audio Library)
+- Pixabay Music (pixabay.com/music)
+- Free Music Archive (freemusicarchive.org, filter lisensi CC)
+
+Setelah file ditambahkan, tombol ON/OFF + slider volume di navbar akan
+otomatis memutarnya secara loop.
